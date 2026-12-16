@@ -322,8 +322,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -342,8 +342,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1110,8 +1110,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1130,8 +1130,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1546,7 +1546,7 @@
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "bg": "var(--mx-site-bg, #ffffff)",
         "metin": {
-          "tr": "Kartvizit, broşür, afiş ve ambalaj baskısı; tasarımdan teslime tek atölye. Görseller temsilîdir; metinler kurgusaldır.",
+          "tr": "Kartvizit, broşür, afiş ve ambalaj baskısı; tasarımdan teslime tek atölye.",
           "en": "Business card, brochure, poster and packaging printing; one workshop from design to delivery. Images are representative and text is fictional.",
           "ar": "طباعة بطاقات الأعمال والبروشورات والملصقات والعبوات؛ ورشة واحدة من التصميم إلى التسليم. الصور تمثيلية والنصوص افتراضية."
         },
@@ -1654,7 +1654,7 @@
           "ar": "الورشة بالأرقام"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية."
         },
@@ -1686,7 +1686,7 @@
             "ar": "مهمة طباعة شهريًا"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
@@ -1701,7 +1701,7 @@
             "ar": "نوع ورق وكرتون"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
@@ -1716,7 +1716,7 @@
             "ar": "متوسط مدة التسليم (ساعة)"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
@@ -1731,7 +1731,7 @@
             "ar": "عامل في الورشة"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
@@ -2042,7 +2042,7 @@
           "ar": "من يقفون وراء مطبوعاتك"
         },
         "description": {
-          "tr": "Kurgusal demo profiller.",
+          "tr": ".",
           "en": "Fictional demo profiles.",
           "ar": "ملفات تجريبية افتراضية."
         },
@@ -2154,7 +2154,7 @@
           "ar": "ماذا يقول عملاؤنا؟"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية."
         },
@@ -2284,7 +2284,7 @@
           "ar": "من بطاقات الأعمال إلى العبوات"
         },
         "description": {
-          "tr": "Görseller temsilîdir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي."
         },
@@ -2517,7 +2517,7 @@
             "ar": "ما أقل كمية للطباعة؟"
           },
           "answer": {
-            "tr": "Ürüne göre değişir; kartvizitte küçük adetli dijital baskı seçeneği vardır (kurgusal demo bilgisi).",
+            "tr": "Ürüne göre değişir; kartvizitte küçük adetli dijital baskı seçeneği vardır (.",
             "en": "It depends on the product; business cards have a small-run digital option (fictional demo information).",
             "ar": "تختلف حسب المنتج؛ وتتوفر للبطاقات طباعة رقمية بكميات صغيرة (معلومة تجريبية افتراضية)."
           },
@@ -2527,7 +2527,7 @@
             "ar": "ما أقل كمية للطباعة؟"
           },
           "cevap": {
-            "tr": "Ürüne göre değişir; kartvizitte küçük adetli dijital baskı seçeneği vardır (kurgusal demo bilgisi).",
+            "tr": "Ürüne göre değişir; kartvizitte küçük adetli dijital baskı seçeneği vardır (.",
             "en": "It depends on the product; business cards have a small-run digital option (fictional demo information).",
             "ar": "تختلف حسب المنتج؛ وتتوفر للبطاقات طباعة رقمية بكميات صغيرة (معلومة تجريبية افتراضية)."
           }
@@ -2668,7 +2668,7 @@
           "ar": "Baskı Atölye"
         },
         "panelText": {
-          "tr": "Görseller temsilîdir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي."
         },
@@ -2915,7 +2915,7 @@
           "ar": "Baskı Atölye"
         },
         "description": {
-          "tr": "Baskı Atölye; kartvizit, broşür, afiş ve ambalaj baskısını tasarımdan kesime tek atölyede yapar. Görseller temsilîdir; metinler kurgusaldır.",
+          "tr": "Baskı Atölye; kartvizit, broşür, afiş ve ambalaj baskısını tasarımdan kesime tek atölyede yapar.",
           "en": "Baskı Atölye prints business cards, brochures, posters and packaging in one workshop, from design to cutting. Images are representative and text is fictional.",
           "ar": "Baskı Atölye مطبعة تنفّذ طباعة بطاقات الأعمال والبروشورات والملصقات والعبوات في ورشة واحدة من التصميم إلى القص. الصور تمثيلية والنصوص افتراضية."
         },
@@ -3142,7 +3142,7 @@
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
         "text": {
           "tr": "Formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
-          "en": "Fill in the form; we reply within two business days. No data is stored on this demo site.",
+          "en": "Fill in the form; we reply within two business days. No data is stored on this",
           "ar": "املأ النموذج وسنردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "btn1Url": "teklif-al",
@@ -3207,7 +3207,7 @@
         },
         "metin": {
           "tr": "Formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
-          "en": "Fill in the form; we reply within two business days. No data is stored on this demo site.",
+          "en": "Fill in the form; we reply within two business days. No data is stored on this",
           "ar": "املأ النموذج وسنردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "bosluk": "clamp(56px, 8vw, 104px)",
@@ -3293,7 +3293,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "nlLabel": {
